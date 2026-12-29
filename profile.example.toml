@@ -1,0 +1,12 @@
+# Copy to profile.toml. Everything here is optional. The bot already sees your Discord
+# roles; use this for what role names don't say.
+
+about = "I'm a college student. I care most about deadlines, events I signed up for, and paid opportunities."
+
+# Use the server's exact name or its ID.
+[servers."Robotics Club"]
+notes = "I'm the treasurer, so anything about budgets, purchases or reimbursements is mine to handle."
+ignore_channels = ["memes", "bot-commands"]
+
+[servers."Some Noisy Server"]
+ignore = true

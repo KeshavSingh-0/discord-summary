@@ -1,0 +1,4 @@
+anthropic>=2.25,<3
+discord.py>=2.7,<3
+python-dotenv>=1.2,<2
+tzdata
